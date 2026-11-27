@@ -12,11 +12,6 @@ AI tool).
 • Range of types: 3–4 small, labelled sketches (tent/flip, page-a-day, perpetual cube, slider, or dial),
 with one line each on how it works.
 • Selection: circle your chosen calendar and give 2–3 reasons for choosing it.
-
-Mr. Sugrue – 3rd Year Graphics 26/27
-
-Mr. Sugrue – 3rd Year Graphics 26/27· Page 2
-
 • Extras that lift the mark:
 – a research table (what I did · where · primary or secondary)
 – a short timeline of how desk calendars have changed.
@@ -54,42 +49,3 @@ underneath.
 mechanism, or an exploded view.
 • In use: one sketch of the calendar on a desk, being flipped or changed.
 • Links: arrows connecting each sketch to your notes in A and B.
-Presentation (8 marks): organise the sheet into ruled panels labelled A, B and C. Use a colour
-scheme taken from your calendar. Ink over pencil, highlight key geometry words, and leave white space
-around the hero sketch. The sheet should be full but not cramped.
-Page 2 – Sheet 2: Measured drawings (40 marks)
-Sheet 2 is an accurate, dimensioned drawing in first angle orthographic projection, by hand or in
-CAD. 32 marks go to the views, dimensions, and conventions, and 8 to accuracy, drafting, and layout.
-Measure the real calendar first with a ruler or vernier callipers and record every size on a dimensioned
-sketch. Label every view by name.
-D. Front elevation
-• Label it "Elevation". Choose the view that shows the most detail, e.g. the date face.
-• Use one stated scale for all views: 1:1 if it fits, otherwise 1:2.
-• Draw centre lines through symmetrical parts and holes. Show hidden detail as dashed lines.
-• An X–Y ground line under the elevation and end elevation is optional but looks professional.
-
-Mr. Sugrue – 3rd Year Graphics 26/27
-
-Mr. Sugrue – 3rd Year Graphics 26/27· Page 3
-
-E. Plan
-• Label it "Plan". Project it directly below the elevation, with widths lining up.
-• Dimension angles here, for example the angle of a hexagonal base or the splay of the stand.
-F. End elevation(s)
-• Label it "End Elevation". In first angle, the view from the left goes on the right, with heights lining
-up.
-• Show the profile clearly: the tent angle, the stand, or the cube depth.
-• Top-mark extra: a sectional view (e.g. "Section A–A"). Show the cutting plane with arrows on the
-elevation and hatch the cut surfaces at 45°. This reveals the hidden thickness and the inside.
-G. Dimensions, conventions, and title block
-• Main dimensions: overall height, width, and depth on the orthographic views (never on the
-pictorial). Add key features too: Ø for diameters, R for radii, and angles in degrees.
-• Sensible values: whole millimetres, e.g. 210, not 210.69. Do not repeat a dimension and keep
-dimensions outside the views where possible.
-• Line types: outlines thick; projection and dimension lines thin; hidden detail dashed; centre lines
-chain. Use neat, consistent arrowheads.
-• Title block: school, "Junior Cycle Graphics", examination number, first angle symbol, scale, units
-(mm).
-• Top-mark extras:
-– a rendered isometric pictorial of the calendar
-– 1–2 detail views circled on a view and enlarged, labelled e.g. "DETAIL B SCALE 2:1"
